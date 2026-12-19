@@ -1,0 +1,13 @@
+{
+  "mode": "synthetic_tones",
+  "model": "logistic_regression",
+  "selected_C": 0.1,
+  "validation_macro_f1": 1.0,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "sample_counts": {
+    "train": 112,
+    "val": 112,
+    "test": 112
+  }
+}
